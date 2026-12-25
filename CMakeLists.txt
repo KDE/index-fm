@@ -47,9 +47,7 @@ include(FeatureSummary)
 find_package(Qt6 ${REQUIRED_QT_VERSION} REQUIRED COMPONENTS Core Multimedia Sql Qml Quick QuickControls2)
 find_package(KF6 ${REQUIRED_KF_VERSION} REQUIRED COMPONENTS I18n CoreAddons Archive)
 
-if(ANDROID)
-    find_package(Qt6 ${REQUIRED_QT_VERSION} REQUIRED COMPONENTS QuickControls2)
-elseif(UNIX)
+if(UNIX AND NOT ANDROID)
     find_package(Qt6 ${REQUIRED_QT_VERSION} REQUIRED COMPONENTS DBus)
     find_package(KF6 ${REQUIRED_KF_VERSION} REQUIRED COMPONENTS KIO)
 
