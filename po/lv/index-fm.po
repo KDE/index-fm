@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the index-fm package.
 #
 # SPDX-FileCopyrightText: 2025-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: index-fm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2026-11-11 12:52+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -79,7 +80,7 @@ msgstr "Terminālis"
 #: src/main.qml:192
 #, kde-format
 msgid "Tagged"
-msgstr "Pievienot birka"
+msgstr "Ar birkām"
 
 #: src/main.qml:193
 #, kde-format
@@ -186,7 +187,7 @@ msgstr "Atvērt dalītā skatā"
 #: src/widgets/previewer/FilePreviewer.qml:96
 #, kde-format
 msgid "Details"
-msgstr "Informācija"
+msgstr "Sīkāka informācija"
 
 #: src/widgets/previewer/FilePreviewer.qml:97
 #, kde-format
@@ -246,7 +247,7 @@ msgstr "Visi"
 #: src/widgets/previewer/FileProperties.qml:153
 #, kde-format
 msgid "Ownership"
-msgstr "Īpašnieks"
+msgstr "Īpašumtiesības"
 
 #: src/widgets/previewer/FontPreviewer.qml:31
 #, kde-format
@@ -280,7 +281,7 @@ msgstr "Noņemt „%1“"
 #, kde-format
 msgid ""
 "Are you sure you want to remove this tag? This operation can not be undone."
-msgstr "Vai tiešām vēlaties noņemt šo birku? Šo operāciju atcelt nevarēs."
+msgstr "Vai tiešām vēlaties noņemt šo birku? Šo darbību nevarēs atsaukt."
 
 #: src/widgets/views/Browser.qml:168
 #, kde-format
@@ -326,12 +327,12 @@ msgstr "Attālās vietas un ierīces, piemēram, diski, tālruņi un kameras"
 #: src/widgets/views/FavoritesSection.qml:20
 #, kde-format
 msgid "Favorite files"
-msgstr "Pievienot datnes iecienītajām"
+msgstr "Iecienītās datnes"
 
 #: src/widgets/views/FavoritesSection.qml:21
 #, kde-format
 msgid "Your files marked as favorites"
-msgstr "Jūs pievienojāt datnes iecienītajām"
+msgstr "Datnes, kuras atzīmējāt kā iecienītas"
 
 #: src/widgets/views/FileMenu.qml:43
 #, kde-format
@@ -371,12 +372,12 @@ msgstr "Pievienot birku"
 #: src/widgets/views/FileMenu.qml:174
 #, kde-format
 msgid "UnFav"
-msgstr "Nav iecienīta"
+msgstr "Noņemt no iecienītajām"
 
 #: src/widgets/views/FileMenu.qml:174
 #, kde-format
 msgid "Fav"
-msgstr "Iecienīta"
+msgstr "Atzīmēt kā iecienītu"
 
 #: src/widgets/views/FileMenu.qml:231 src/widgets/views/PlacesSideBar.qml:90
 #, kde-format
@@ -431,7 +432,7 @@ msgstr "Mūzika"
 #: src/widgets/views/HomeView.qml:174
 #, kde-format
 msgid "Your most recent music files"
-msgstr "Nesen atskaņotās mūzikas datnes"
+msgstr "Jaunākās mūzikas datnes"
 
 #: src/widgets/views/HomeView.qml:214
 #, kde-format
@@ -441,7 +442,7 @@ msgstr "Attēli"
 #: src/widgets/views/HomeView.qml:215
 #, kde-format
 msgid "Your most recent image files"
-msgstr "Nesen aplūkoto attēlu datnes"
+msgstr "Jaunākās attēlu datnes"
 
 #: src/widgets/views/PlacesSection.qml:19
 #: src/widgets/views/SettingsDialog.qml:434
@@ -511,8 +512,8 @@ msgstr "Dinamiskie iestatījumi"
 msgid ""
 "Save custom preferences per directory, otherwise use the default preferences."
 msgstr ""
-"Saglabāt katrai mapei iestatījumu atsevišķi. Pretējā gadījumā visām būs "
-"noklusējuma iestatījumi."
+"Saglabāt pielāgotus iestatījumus katrai mapei; pretējā gadījumā lietot "
+"noklusējuma iestatījumus."
 
 #: src/widgets/views/SettingsDialog.qml:46
 #, kde-format
@@ -549,7 +550,7 @@ msgstr "Dot priekšroku priekšskatījumam"
 msgid ""
 "Open files in a preview mode instead of opening them in a dedicated "
 "application."
-msgstr "Atvērt datnes priekšskatījuma režīmā, bet ne atsevišķā programmā"
+msgstr "Atvērt datnes priekšskatījuma režīmā, nevis atsevišķā lietotnē."
 
 #: src/widgets/views/SettingsDialog.qml:92
 #, kde-format
@@ -564,7 +565,7 @@ msgstr "Sīktēli"
 #: src/widgets/views/SettingsDialog.qml:97
 #, kde-format
 msgid "Show previews of images, videos and PDF files."
-msgstr "Rādīt attēlu, video un PDF datņu priekšskatījumus"
+msgstr "Rādīt attēlu, video un PDF datņu priekšskatījumus."
 
 #: src/widgets/views/SettingsDialog.qml:109
 #, kde-format
@@ -642,7 +643,7 @@ msgstr "S"
 #: src/widgets/views/SettingsDialog.qml:341
 #, kde-format
 msgid "Use overview mode as default on launch."
-msgstr "Palaižot kā noklusējumu lietot kopskatu"
+msgstr "Palaižot kā noklusējumu lietot kopskatu."
 
 #: src/widgets/views/SettingsDialog.qml:352
 #, kde-format
@@ -655,8 +656,8 @@ msgid ""
 "Show the actions bar in the main view. Otherwise it will be shown in the "
 "application menu."
 msgstr ""
-"Galvenajā skatā rādīt darbību joslu. Pretējā gadījumā tās būs redzama "
-"programmas izvēlnē."
+"Galvenajā skatā rādīt darbību joslu. Pretējā gadījumā tā būs redzama "
+"lietotnes izvēlnē."
 
 #: src/widgets/views/SettingsDialog.qml:366
 #, kde-format
@@ -671,7 +672,8 @@ msgstr "Sinhronizēt termināli"
 #: src/widgets/views/SettingsDialog.qml:372
 #, kde-format
 msgid "Sync the terminal current working directory to the browser location."
-msgstr "Sinhronizēt terminālī atvērto dati ar vietu pārlūkā."
+msgstr ""
+"Sinhronizēt termināļa pašreizējo darba mapi ar atrašanās vietu pārlūkā."
 
 #: src/widgets/views/SettingsDialog.qml:384
 #, kde-format
@@ -714,12 +716,12 @@ msgstr "Attālās"
 #: src/widgets/views/SettingsDialog.qml:473
 #, kde-format
 msgid "Access to network locations."
-msgstr "Piekļuva attālajām vietām."
+msgstr "Piekļuve tīkla vietām."
 
 #: src/widgets/views/SettingsDialog.qml:488
 #, kde-format
 msgid "Removable"
-msgstr "Noņemams"
+msgstr "Noņemamās"
 
 #: src/widgets/views/SettingsDialog.qml:489
 #, kde-format
@@ -734,7 +736,7 @@ msgstr "Ierīces"
 #: src/widgets/views/SettingsDialog.qml:505
 #, kde-format
 msgid "Access drives."
-msgstr "Piekļūt datu nesējiem."
+msgstr "Piekļuve diskiem."
 
 #: src/widgets/views/ShortcutsDialog.qml:13
 #, kde-format
